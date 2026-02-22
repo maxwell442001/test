@@ -1,0 +1,7 @@
+{
+  "name": "الأطيب",
+  "description": "A high-performance Order Management & Analytics system featuring an 18-hour operational day cycle, multi-role dashboards, real-time KPI tracking, and operational efficiency scoring.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

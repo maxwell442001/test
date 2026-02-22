@@ -1,0 +1,9 @@
+{
+    "short_name": "الأطيب",
+    "name": "الأطيب | نظام إدارة الطلبات",
+    "icons": [],
+    "start_url": ".",
+    "display": "standalone",
+    "theme_color": "#013F32",
+    "background_color": "#FFF3EA"
+}
